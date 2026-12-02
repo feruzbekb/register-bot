@@ -55,7 +55,8 @@ def set_photo(update: Update, context: CallbackContext) -> int:
     update.message.reply_text(
         "Lakatsiyangiz?",
         reply_markup=ReplyKeyboardMarkup(
-            [[KeyboardButton("Lakatsiya", request_location=True, resize_keyboard=True)]]
+            [[KeyboardButton("Lakatsiya", request_location=True)]],
+             resize_keyboard=True,
         ),
     )
 
@@ -70,7 +71,8 @@ def set_location(update: Update, context: CallbackContext) -> int:
     update.message.reply_text(
         "Telefon Nomeringiz?",
         reply_markup=ReplyKeyboardMarkup(
-            [[KeyboardButton("Telefon Nome", request_contact=True, resize_keyboard=True)]]
+            [[KeyboardButton("Telefon Nome", request_contact=True)]],
+            resize_keyboard=True,
         ),
     )
 
